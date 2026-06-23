@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "BillBanao",
+    "name": "Bill Banao",
     "slug": "BillBanao",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
@@ -16,14 +16,25 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.saketyadav.billbanao",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-web-browser",
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1f167d08-24be-4b30-a69b-2dcdf3dcab75"
+      }
     }
   }
 }
